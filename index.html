@@ -6,16 +6,16 @@
   One HTML file, no build step. Notes for people and AI agents: README.md and AGENTS.md.
   Scroll motion: CSS scroll-driven animations and an inline script, no libraries. A GSAP build of this page: index.gsap.html.
 -->
-<html lang="en">
+<html lang="es">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Reflow — phone and laptop repair at the window, Manchester</title>
-<meta name="description" content="Reflow repairs phones and laptops at a bench in the shop window on Tib Street, Manchester: a free fifteen-minute diagnosis, a fixed price before work starts and a 12-month warranty.">
+<title>ReparacionesPapus — reparación de celulares y laptops en Lima</title>
+<meta name="description" content="ReparacionesPapus repara celulares y laptops en Miraflores, Lima: diagnóstico gratuito de quince minutos, precio cerrado antes de empezar y garantía de 12 meses.">
 <meta name="generator" content="8B Templates">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Reflow — phone and laptop repair at the window, Manchester">
-<meta property="og:description" content="Reflow repairs phones and laptops at a bench in the shop window on Tib Street, Manchester: a free fifteen-minute diagnosis, a fixed price before work starts and a 12-month warranty.">
+<meta property="og:title" content="ReparacionesPapus — reparación de celulares y laptops en Lima">
+<meta property="og:description" content="ReparacionesPapus repara celulares y laptops en Miraflores, Lima: diagnóstico gratuito de quince minutos, precio cerrado antes de empezar y garantía de 12 meses.">
 <meta property="og:image" content="https://your-domain.example/preview.png" data-8b-placeholder="og-image">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2064%2064'%3E%3Crect%20width%3D'64'%20height%3D'64'%20rx%3D'14'%20fill%3D'%230000ff'%2F%3E%3Ctext%20x%3D'32'%20y%3D'45'%20font-family%3D'Arial%2CHelvetica%2Csans-serif'%20font-size%3D'38'%20font-weight%3D'700'%20text-anchor%3D'middle'%20fill%3D'%23f5f5f5'%3ER%3C%2Ftext%3E%3C%2Fsvg%3E" data-8b-placeholder="favicon">
@@ -237,6 +237,8 @@ textarea.m-field__control { min-height: 96px; resize: vertical; }
   #opening .op-wm__letter { display: grid; grid-template-rows: repeat(7, calc(var(--u) * var(--pitch))); width: calc(var(--u) * 5); }
   #opening .op-wm__row { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); align-items: center; }
   #opening .op-wm__row i { height: calc(var(--u) * .56); margin-inline: calc(var(--u) * .09); border-radius: var(--radius-1); background: var(--color-3); }
+  #opening .op-wm > * { display: none; }
+  #opening .op-wm::after { content: "REPARACIONESPAPUS"; font-family: var(--font-2); font-size: clamp(22px, 6.5vw, 92px); font-weight: 500; letter-spacing: .03em; }
   #opening .op-copy { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: var(--space-1); row-gap: 20px; align-items: end; align-content: end; min-height: clamp(190px, 27vh, 240px); padding-bottom: clamp(24px, 5vh, 56px); }
   #opening .op-title { grid-column: 1 / span 2; max-width: 17em; color: var(--color-2); }
   #opening .op-lead { grid-column: 3; max-width: 30ch; color: var(--color-4); }
@@ -781,45 +783,49 @@ textarea.m-field__control { min-height: 96px; resize: vertical; }
   [data-8b-live] #visit .vs-w3 { animation-range: cover 23.2759vh cover 75vh; }
 }
 </style>
+<style>
+.whatsapp-float { position: fixed; right: var(--space-1); bottom: var(--space-1); z-index: 40; display: inline-flex; align-items: center; gap: 10px; padding: 14px 18px; border-radius: var(--radius-1); background: #25d366; color: #102217; font-family: var(--font-2); font-size: 14px; font-weight: 500; text-decoration: none; box-shadow: 0 4px 18px rgb(0 0 0 / 25%); }
+.whatsapp-float:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+</style>
 <script data-8b-part="motion-gate">
 if (matchMedia('(prefers-reduced-motion: no-preference)').matches && CSS.supports('animation-timeline: view()')) document.documentElement.setAttribute('data-8b-live', '');
 </script>
 </head>
 <body>
-<a class="skip m-text-3" href="#main">Skip to content</a>
+<a class="skip m-text-3" href="#main">Saltar al contenido</a>
 <!-- navigation: top bar: dash mark and name, opening hours, section links, Book a repair button; phone menu overlay -->
 <header id="navigation" data-8b-section="navigation">
   <div class="nav__bar">
-    <a class="nav__brand" href="#opening"><span class="nav__mark" aria-hidden="true"><span class="m-dash"></span><span class="m-dash"></span><span class="m-dash"></span></span>Reflow</a>
-    <p class="nav__hours m-text-3">Mon–Sat 09:00–19:00 · Walk-ins welcome</p>
-    <nav class="nav__links-wrap" aria-label="Main">
+    <a class="nav__brand" href="#opening"><span class="nav__mark" aria-hidden="true"><span class="m-dash"></span><span class="m-dash"></span><span class="m-dash"></span></span>ReparacionesPapus</a>
+    <p class="nav__hours m-text-3">Lun–sáb 09:00–19:00 · Se atiende sin cita</p>
+    <nav class="nav__links-wrap" aria-label="Navegación principal">
       <ul class="nav__links">
-        <li><a class="m-link" href="#diagnosis">Diagnosis</a></li>
-        <li><a class="m-link" href="#prices">Prices</a></li>
-        <li><a class="m-link" href="#refurb">Refurbished</a></li>
-        <li><a class="m-link" href="#fleet">Business</a></li>
+        <li><a class="m-link" href="#diagnosis">Diagnóstico</a></li>
+        <li><a class="m-link" href="#prices">Precios</a></li>
+        <li><a class="m-link" href="#refurb">Reacondicionados</a></li>
+        <li><a class="m-link" href="#fleet">Empresas</a></li>
       </ul>
     </nav>
     <div class="nav__end">
-      <a class="m-btn" href="#visit"><span class="m-btn__label">Book a repair</span></a>
-      <button class="nav__toggle m-icon-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu"><span class="m-icon-btn__bar"></span><span class="m-icon-btn__bar"></span></button>
+      <a class="m-btn" href="#visit"><span class="m-btn__label">Pedir reparación</span></a>
+      <button class="nav__toggle m-icon-btn" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-menu"><span class="m-icon-btn__bar"></span><span class="m-icon-btn__bar"></span></button>
     </div>
   </div>
   <div class="nav__menu m-surface" id="nav-menu" hidden>
-    <button class="nav__menu-close m-icon-btn" type="button" aria-label="Close menu"><span class="m-icon-btn__bar"></span><span class="m-icon-btn__bar"></span></button>
-    <nav aria-label="Menu">
+    <button class="nav__menu-close m-icon-btn" type="button" aria-label="Cerrar menú"><span class="m-icon-btn__bar"></span><span class="m-icon-btn__bar"></span></button>
+    <nav aria-label="Menú">
       <ul class="nav__menu-links m-text-4">
-        <li><a href="#diagnosis">Diagnosis</a></li>
-        <li><a href="#prices">Prices</a></li>
-        <li><a href="#refurb">Refurbished</a></li>
-        <li><a href="#fleet">Business</a></li>
-        <li><a href="#visit">Visit &amp; book</a></li>
+        <li><a href="#diagnosis">Diagnóstico</a></li>
+        <li><a href="#prices">Precios</a></li>
+        <li><a href="#refurb">Reacondicionados</a></li>
+        <li><a href="#fleet">Empresas</a></li>
+        <li><a href="#visit">Visítanos y reserva</a></li>
       </ul>
     </nav>
     <div class="nav__menu-meta m-text-3">
-      <p>23 Tib Street, Manchester M4 1LX</p>
-      <p><a data-8b-placeholder="phone" class="m-link" href="tel:+441610000000">0161 000 0000</a></p>
-      <p>Mon–Sat 09:00–19:00 · Walk-ins welcome</p>
+      <p>Av. Papus 123, Miraflores, Lima</p>
+      <p><a data-8b-placeholder="phone" class="m-link" href="tel:+51987534674">+51 987 534 674</a></p>
+      <p>Lun–sáb 09:00–19:00 · Se atiende sin cita</p>
     </div>
   </div>
 </header>
@@ -829,228 +835,228 @@ if (matchMedia('(prefers-reduced-motion: no-preference)').matches && CSS.support
   <div class="op-stage m-surface">
     <div class="op-wm" aria-hidden="true"><span class="op-wm__half"><span class="op-wm__letter" style="--l:0"><span class="op-wm__row" data-r="0" style="--r:0"><i style="grid-column:1/span 4"></i></span><span class="op-wm__row" data-r="1" style="--r:1"><i style="grid-column:1/span 1"></i><i style="grid-column:5/span 1"></i></span><span class="op-wm__row" data-r="2" style="--r:2"><i style="grid-column:1/span 1"></i><i style="grid-column:5/span 1"></i></span><span class="op-wm__row" data-r="3" style="--r:3"><i style="grid-column:1/span 4"></i></span><span class="op-wm__row" data-r="4" style="--r:4"><i style="grid-column:1/span 1"></i><i style="grid-column:3/span 1"></i></span><span class="op-wm__row" data-r="5" style="--r:5"><i style="grid-column:1/span 1"></i><i style="grid-column:4/span 1"></i></span><span class="op-wm__row" data-r="6" style="--r:6"><i style="grid-column:1/span 1"></i><i style="grid-column:5/span 1"></i></span></span><span class="op-wm__letter" style="--l:1"><span class="op-wm__row" data-r="0" style="--r:0"><i style="grid-column:1/span 5"></i></span><span class="op-wm__row" data-r="1" style="--r:1"><i style="grid-column:1/span 1"></i></span><span class="op-wm__row" data-r="2" style="--r:2"><i style="grid-column:1/span 1"></i></span><span class="op-wm__row" data-r="3" style="--r:3"><i style="grid-column:1/span 4"></i></span><span class="op-wm__row" data-r="4" style="--r:4"><i style="grid-column:1/span 1"></i></span><span class="op-wm__row" data-r="5" style="--r:5"><i style="grid-column:1/span 1"></i></span><span class="op-wm__row" data-r="6" style="--r:6"><i style="grid-column:1/span 5"></i></span></span><span class="op-wm__letter" style="--l:2"><span class="op-wm__row" data-r="0" style="--r:0"><i style="grid-column:1/span 5"></i></span><span class="op-wm__row" data-r="1" style="--r:1"><i style="grid-column:1/span 1"></i></span><span class="op-wm__row" data-r="2" style="--r:2"><i style="grid-column:1/span 1"></i></span><span class="op-wm__row" data-r="3" style="--r:3"><i style="grid-column:1/span 4"></i></span><span class="op-wm__row" data-r="4" style="--r:4"><i style="grid-column:1/span 1"></i></span><span class="op-wm__row" data-r="5" style="--r:5"><i style="grid-column:1/span 1"></i></span><span class="op-wm__row" data-r="6" style="--r:6"><i style="grid-column:1/span 1"></i></span></span></span><span class="op-wm__half"><span class="op-wm__letter" style="--l:3"><span class="op-wm__row" data-r="0" style="--r:0"><i style="grid-column:1/span 1"></i></span><span class="op-wm__row" data-r="1" style="--r:1"><i style="grid-column:1/span 1"></i></span><span class="op-wm__row" data-r="2" style="--r:2"><i style="grid-column:1/span 1"></i></span><span class="op-wm__row" data-r="3" style="--r:3"><i style="grid-column:1/span 1"></i></span><span class="op-wm__row" data-r="4" style="--r:4"><i style="grid-column:1/span 1"></i></span><span class="op-wm__row" data-r="5" style="--r:5"><i style="grid-column:1/span 1"></i></span><span class="op-wm__row" data-r="6" style="--r:6"><i style="grid-column:1/span 5"></i></span></span><span class="op-wm__letter" style="--l:4"><span class="op-wm__row" data-r="0" style="--r:0"><i style="grid-column:2/span 3"></i></span><span class="op-wm__row" data-r="1" style="--r:1"><i style="grid-column:1/span 1"></i><i style="grid-column:5/span 1"></i></span><span class="op-wm__row" data-r="2" style="--r:2"><i style="grid-column:1/span 1"></i><i style="grid-column:5/span 1"></i></span><span class="op-wm__row" data-r="3" style="--r:3"><i style="grid-column:1/span 1"></i><i style="grid-column:5/span 1"></i></span><span class="op-wm__row" data-r="4" style="--r:4"><i style="grid-column:1/span 1"></i><i style="grid-column:5/span 1"></i></span><span class="op-wm__row" data-r="5" style="--r:5"><i style="grid-column:1/span 1"></i><i style="grid-column:5/span 1"></i></span><span class="op-wm__row" data-r="6" style="--r:6"><i style="grid-column:2/span 3"></i></span></span><span class="op-wm__letter" style="--l:5"><span class="op-wm__row" data-r="0" style="--r:0"><i style="grid-column:1/span 1"></i><i style="grid-column:5/span 1"></i></span><span class="op-wm__row" data-r="1" style="--r:1"><i style="grid-column:1/span 1"></i><i style="grid-column:5/span 1"></i></span><span class="op-wm__row" data-r="2" style="--r:2"><i style="grid-column:1/span 1"></i><i style="grid-column:5/span 1"></i></span><span class="op-wm__row" data-r="3" style="--r:3"><i style="grid-column:1/span 1"></i><i style="grid-column:3/span 1"></i><i style="grid-column:5/span 1"></i></span><span class="op-wm__row" data-r="4" style="--r:4"><i style="grid-column:1/span 1"></i><i style="grid-column:3/span 1"></i><i style="grid-column:5/span 1"></i></span><span class="op-wm__row" data-r="5" style="--r:5"><i style="grid-column:1/span 2"></i><i style="grid-column:4/span 2"></i></span><span class="op-wm__row" data-r="6" style="--r:6"><i style="grid-column:1/span 1"></i><i style="grid-column:5/span 1"></i></span></span></span></div>
     <div class="op-copy">
-      <h1 class="op-title m-text-4"><span class="sr-only">Reflow: </span>Phone and laptop repair, done at the window while you watch.</h1>
-      <p class="op-lead m-text">A free fifteen-minute diagnosis and a fixed price before we pick up a screwdriver. Most screens and batteries are back in your hand within the hour.</p>
+      <h1 class="op-title m-text-4"><span class="sr-only">ReparacionesPapus: </span>Reparamos celulares y laptops a la vista, mientras tú observas.</h1>
+      <p class="op-lead m-text">Diagnóstico gratuito de quince minutos y precio cerrado antes de tocar un destornillador. La mayoría de las pantallas y baterías están listas en menos de una hora.</p>
       <div class="op-actions">
-        <a class="m-btn" href="#visit"><span class="m-btn__label">Book a repair</span></a>
-        <a class="m-link" href="#prices">See the price wall</a>
+        <a class="m-btn" href="#visit"><span class="m-btn__label">Pedir reparación</span></a>
+        <a class="m-link" href="#prices">Ver precios</a>
       </div>
     </div>
     <ul class="op-bar m-text-3">
-      <li>23 Tib Street, Manchester</li>
-      <li><a data-8b-placeholder="phone" href="tel:+441610000000">0161 000 0000</a></li>
-      <li>Walk-ins until 18:00</li>
-      <li>Mon–Sat 09:00–19:00</li>
+      <li>Av. Papus 123, Miraflores, Lima</li>
+      <li><a data-8b-placeholder="phone" href="tel:+51987534674">+51 987 534 674</a></li>
+      <li>Sin cita hasta las 18:00</li>
+      <li>Lun–sáb 09:00–19:00</li>
     </ul>
     <div class="op-flood" aria-hidden="true"></div>
   </div>
   <div class="op-second m-surface-2">
-    <p class="m-spread" data-8b-motion="spread" data-8b-split="words">Cracked, drowned, drained, dead or just slow</p>
+    <p class="m-spread" data-8b-motion="spread" data-8b-split="words">Rotos, mojados, descargados, muertos o simplemente lentos</p>
     <div class="op-stair">
-      <h2 class="op-stair__title m-text-2"><span class="op-stair__word w1">Most</span> <span class="op-stair__word w2">broken</span> <span class="op-stair__word w3">things</span> <span class="op-stair__word w4">are</span> <span class="op-stair__word w5"><span class="m-select">fixable.</span></span></h2>
+      <h2 class="op-stair__title m-text-2"><span class="op-stair__word w1">Casi</span> <span class="op-stair__word w2">todo lo</span> <span class="op-stair__word w3">que se</span> <span class="op-stair__word w4">rompe</span> <span class="op-stair__word w5"><span class="m-select">se repara.</span></span></h2>
       <div class="op-tiles">
-        <figure class="op-tile t1"><img loading="lazy" src="https://images.unsplash.com/photo-1756408547337-34e12d0e6242?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MXx8Y3JhY2tlZCUyMHBob25lJTIwc2NyZWVufGVufDF8Mnx8fDE3OTEzODIzNDZ8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=300&amp;q=60" alt="Splinters of shattered screen glass on a dark surface" width="1600" height="1600"></figure>
-        <figure class="op-tile t2"><img loading="lazy" src="https://images.unsplash.com/photo-1624465991603-ea7793b4fc7d?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NHx8cGhvbmUlMjByZXBhaXJ8ZW58MXwyfHx8MTc5MTM4MjMyNnww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=300&amp;q=60" alt="An opened phone with its battery and logic board exposed" width="1600" height="1600"></figure>
-        <figure class="op-tile t3"><img loading="lazy" src="https://images.unsplash.com/photo-1592919671972-0e8d55457cb1?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NXx8c21hcnRwaG9uZSUyMGRpc2Fzc2VtYmxlZHxlbnwxfDJ8fHwxNzkxMzgyMzQxfDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=300&amp;q=60" alt="A processor cleaned of old thermal paste, ready for a fresh layer" width="1600" height="1600"></figure>
+        <figure class="op-tile t1"><img loading="lazy" src="https://images.unsplash.com/photo-1756408547337-34e12d0e6242?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MXx8Y3JhY2tlZCUyMHBob25lJTIwc2NyZWVufGVufDF8Mnx8fDE3OTEzODIzNDZ8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=300&amp;q=60" alt="Fragmentos de cristal de una pantalla rota sobre una superficie oscura" width="1600" height="1600"></figure>
+        <figure class="op-tile t2"><img loading="lazy" src="https://images.unsplash.com/photo-1624465991603-ea7793b4fc7d?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NHx8cGhvbmUlMjByZXBhaXJ8ZW58MXwyfHx8MTc5MTM4MjMyNnww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=300&amp;q=60" alt="Un celular abierto con la batería y la placa base a la vista" width="1600" height="1600"></figure>
+        <figure class="op-tile t3"><img loading="lazy" src="https://images.unsplash.com/photo-1592919671972-0e8d55457cb1?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NXx8c21hcnRwaG9uZSUyMGRpc2Fzc2VtYmxlZHxlbnwxfDJ8fHwxNzkxMzgyMzQxfDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=300&amp;q=60" alt="Un procesador limpio de pasta térmica antigua, listo para aplicar una nueva capa" width="1600" height="1600"></figure>
       </div>
     </div>
     <div class="op-note">
-      <p class="op-note__text m-text">Since 2014 we have opened phones and laptops on Tib Street: cracked glass, tired batteries, drowned boards, ports packed with pocket lint. We tell you what is wrong, what it costs and whether it is worth it — sometimes the honest answer is a brush, a minute and no bill. <a class="m-link" href="#diagnosis">How the free diagnosis works</a></p>
+      <p class="op-note__text m-text">Desde 2014 reparamos celulares y laptops en Miraflores: pantallas rotas, baterías gastadas, placas mojadas y puertos llenos de pelusa. Te contamos qué falla, cuánto cuesta y si vale la pena repararlo; a veces, la respuesta sincera es un cepillo, un minuto y nada que pagar. <a class="m-link" href="#diagnosis">Así funciona el diagnóstico gratuito</a></p>
     </div>
   </div>
 </section>
 <!-- diagnosis: service explainer: staircase heading, paragraph and a twelve-row checklist with results and a quote (demo: the free diagnosis) (animation: scene:diagnosis-scan) -->
 <section id="diagnosis" class="m-surface" data-8b-section="diagnosis">
   <div class="dg-inner">
-    <p class="m-spread" data-8b-motion="spread" data-8b-split="words">We say what is wrong before we say what it costs</p>
+    <p class="m-spread" data-8b-motion="spread" data-8b-split="words">Primero te contamos qué falla; después, cuánto cuesta</p>
     <div class="dg-grid">
       <div class="dg-head">
-        <h2 class="dg-title m-text-2"><span class="dg-w">Fifteen</span> <span class="dg-w">minutes,</span> <span class="dg-w">free,</span> <span class="dg-w">out loud.</span></h2>
-        <p class="dg-lead m-text">Before any quote, your phone or laptop goes on the test bench in front of you. Twelve checks, each one said out loud and written on your ticket. You leave with the list whether you book the repair or not.</p>
+        <h2 class="dg-title m-text-2"><span class="dg-w">Quince</span> <span class="dg-w">minutos,</span> <span class="dg-w">gratis y</span> <span class="dg-w">sin rodeos.</span></h2>
+        <p class="dg-lead m-text">Antes de darte un presupuesto, ponemos tu celular o laptop en el banco de pruebas, delante de ti. Hacemos doce comprobaciones, te explicamos cada una y la anotamos en tu ficha. Te llevas la lista tanto si encargas la reparación como si no.</p>
       </div>
       <div class="dg-board">
-        <p class="dg-board__head m-text-3"><span>Check</span><span>Result</span></p>
+        <p class="dg-board__head m-text-3"><span>Comprobación</span><span>Resultado</span></p>
         <div class="dg-listwrap">
           <div class="dg-band" aria-hidden="true"></div>
           <ol class="dg-list" data-8b-items=":scope > li">
-            <li class="dg-row m-text-5"><span class="dg-name">Display and touch</span><span class="dg-state"><span class="dg-pending" aria-hidden="true">Queued</span><span class="dg-result is-fault"><span class="m-dash" aria-hidden="true"></span>Replace glass</span></span></li>
-            <li class="dg-row m-text-5"><span class="dg-name">Battery health</span><span class="dg-state"><span class="dg-pending" aria-hidden="true">Queued</span><span class="dg-result is-fault"><span class="m-dash" aria-hidden="true"></span>71%, replace</span></span></li>
-            <li class="dg-row m-text-5"><span class="dg-name">Charging port</span><span class="dg-state"><span class="dg-pending" aria-hidden="true">Queued</span><span class="dg-result"><span class="m-dash" aria-hidden="true"></span>Lint, cleaned free</span></span></li>
-            <li class="dg-row m-text-5"><span class="dg-name">Speakers and microphones</span><span class="dg-state"><span class="dg-pending" aria-hidden="true">Queued</span><span class="dg-result"><span class="m-dash" aria-hidden="true"></span>Pass</span></span></li>
-            <li class="dg-row m-text-5"><span class="dg-name">Cameras and flash</span><span class="dg-state"><span class="dg-pending" aria-hidden="true">Queued</span><span class="dg-result"><span class="m-dash" aria-hidden="true"></span>Pass</span></span></li>
-            <li class="dg-row m-text-5"><span class="dg-name">Face ID and sensors</span><span class="dg-state"><span class="dg-pending" aria-hidden="true">Queued</span><span class="dg-result"><span class="m-dash" aria-hidden="true"></span>Pass</span></span></li>
-            <li class="dg-row m-text-5"><span class="dg-name">Water indicators</span><span class="dg-state"><span class="dg-pending" aria-hidden="true">Queued</span><span class="dg-result"><span class="m-dash" aria-hidden="true"></span>Dry</span></span></li>
-            <li class="dg-row m-text-5"><span class="dg-name">Board power draw</span><span class="dg-state"><span class="dg-pending" aria-hidden="true">Queued</span><span class="dg-result"><span class="m-dash" aria-hidden="true"></span>Normal</span></span></li>
-            <li class="dg-row m-text-5"><span class="dg-name">Wi-Fi, Bluetooth, signal</span><span class="dg-state"><span class="dg-pending" aria-hidden="true">Queued</span><span class="dg-result"><span class="m-dash" aria-hidden="true"></span>Pass</span></span></li>
-            <li class="dg-row m-text-5"><span class="dg-name">Buttons and switches</span><span class="dg-state"><span class="dg-pending" aria-hidden="true">Queued</span><span class="dg-result"><span class="m-dash" aria-hidden="true"></span>Pass</span></span></li>
-            <li class="dg-row m-text-5"><span class="dg-name">Storage health</span><span class="dg-state"><span class="dg-pending" aria-hidden="true">Queued</span><span class="dg-result"><span class="m-dash" aria-hidden="true"></span>Pass</span></span></li>
-            <li class="dg-row m-text-5"><span class="dg-name">Frame and housing</span><span class="dg-state"><span class="dg-pending" aria-hidden="true">Queued</span><span class="dg-result"><span class="m-dash" aria-hidden="true"></span>Small dent, leave</span></span></li>
+            <li class="dg-row m-text-5"><span class="dg-name">Pantalla y táctil</span><span class="dg-state"><span class="dg-pending" aria-hidden="true">En cola</span><span class="dg-result is-fault"><span class="m-dash" aria-hidden="true"></span>Cambiar cristal</span></span></li>
+            <li class="dg-row m-text-5"><span class="dg-name">Estado de la batería</span><span class="dg-state"><span class="dg-pending" aria-hidden="true">En cola</span><span class="dg-result is-fault"><span class="m-dash" aria-hidden="true"></span>71 %, cambiar</span></span></li>
+            <li class="dg-row m-text-5"><span class="dg-name">Puerto de carga</span><span class="dg-state"><span class="dg-pending" aria-hidden="true">En cola</span><span class="dg-result"><span class="m-dash" aria-hidden="true"></span>Pelusa, limpieza gratis</span></span></li>
+            <li class="dg-row m-text-5"><span class="dg-name">Altavoces y micrófonos</span><span class="dg-state"><span class="dg-pending" aria-hidden="true">En cola</span><span class="dg-result"><span class="m-dash" aria-hidden="true"></span>Correcto</span></span></li>
+            <li class="dg-row m-text-5"><span class="dg-name">Cámaras y flash</span><span class="dg-state"><span class="dg-pending" aria-hidden="true">En cola</span><span class="dg-result"><span class="m-dash" aria-hidden="true"></span>Correcto</span></span></li>
+            <li class="dg-row m-text-5"><span class="dg-name">Face ID y sensores</span><span class="dg-state"><span class="dg-pending" aria-hidden="true">En cola</span><span class="dg-result"><span class="m-dash" aria-hidden="true"></span>Correcto</span></span></li>
+            <li class="dg-row m-text-5"><span class="dg-name">Indicadores de humedad</span><span class="dg-state"><span class="dg-pending" aria-hidden="true">En cola</span><span class="dg-result"><span class="m-dash" aria-hidden="true"></span>Seco</span></span></li>
+            <li class="dg-row m-text-5"><span class="dg-name">Consumo eléctrico de la placa</span><span class="dg-state"><span class="dg-pending" aria-hidden="true">En cola</span><span class="dg-result"><span class="m-dash" aria-hidden="true"></span>Normal</span></span></li>
+            <li class="dg-row m-text-5"><span class="dg-name">Wi-Fi, Bluetooth y señal</span><span class="dg-state"><span class="dg-pending" aria-hidden="true">En cola</span><span class="dg-result"><span class="m-dash" aria-hidden="true"></span>Correcto</span></span></li>
+            <li class="dg-row m-text-5"><span class="dg-name">Botones e interruptores</span><span class="dg-state"><span class="dg-pending" aria-hidden="true">En cola</span><span class="dg-result"><span class="m-dash" aria-hidden="true"></span>Correcto</span></span></li>
+            <li class="dg-row m-text-5"><span class="dg-name">Estado del almacenamiento</span><span class="dg-state"><span class="dg-pending" aria-hidden="true">En cola</span><span class="dg-result"><span class="m-dash" aria-hidden="true"></span>Correcto</span></span></li>
+            <li class="dg-row m-text-5"><span class="dg-name">Marco y carcasa</span><span class="dg-state"><span class="dg-pending" aria-hidden="true">En cola</span><span class="dg-result"><span class="m-dash" aria-hidden="true"></span>Pequeño golpe, no reparar</span></span></li>
           </ol>
         </div>
-        <p class="dg-sum m-text">Two repairs found: the glass and the battery. <strong>Quote £129, ready in 50 minutes.</strong> Approve it, or take the list and walk away.</p>
+        <p class="dg-sum m-text">Encontramos dos averías: la pantalla y la batería. <strong>Presupuesto: S/ 620; listo en 50 minutos.</strong> Acéptalo o llévate la lista sin compromiso.</p>
       </div>
     </div>
   </div>
 </section>
 <!-- prices: price list table grouped by device, each row with models, a time bar and a price (demo: Price wall) -->
 <section id="prices" class="m-surface-2" data-8b-section="prices">
-  <p class="m-spread" data-8b-motion="spread" data-8b-split="words">The same board hangs behind the counter</p>
+  <p class="m-spread" data-8b-motion="spread" data-8b-split="words">La misma lista está colgada detrás del mostrador</p>
   <div class="pr-head l-grid">
-    <h2 class="pr-title m-text-2">Price wall</h2>
-    <p class="pr-note m-text">Every price includes the part, the labour, a 12-month warranty and VAT. If the diagnosis finds a cheaper fix, <span class="m-select" data-8b-motion="select">you pay the cheaper price</span>.</p>
+    <h2 class="pr-title m-text-2">Lista de precios</h2>
+    <p class="pr-note m-text">Precios simulados y referenciales en soles (S/), con pieza, mano de obra, 12 meses de garantía e IGV incluidos. Si el diagnóstico encuentra una solución más económica, <span class="m-select" data-8b-motion="select">pagarás el precio más bajo</span>.</p>
   </div>
   <table class="pr-table">
-    <caption class="sr-only">Repair prices and typical bench times</caption>
+    <caption class="sr-only">Precios de reparación y tiempos aproximados</caption>
     <thead class="m-text-3">
-      <tr><th scope="col">Repair</th><th scope="col">Time at the bench <span class="pr-scale" aria-hidden="true">0–3 h</span></th><th scope="col">From</th></tr>
+      <tr><th scope="col">Reparación</th><th scope="col">Tiempo de reparación <span class="pr-scale" aria-hidden="true">0–3 h</span></th><th scope="col">Desde</th></tr>
     </thead>
     <tbody data-8b-items=":scope > tr:not(.pr-group)" data-8b-motion="dash">
-      <tr class="pr-group"><th colspan="3" scope="colgroup" class="m-text-3">Phones</th></tr>
-      <tr><th scope="row"><span class="pr-name m-text-5">Screen, glass and display</span><span class="pr-models m-text-3">iPhone 11–16, Pixel 6–9, Galaxy S21–S24</span></th><td><span class="pr-time"><span class="pr-bar m-dash" style="--m:45"></span><span class="m-text-3">45 min</span></span></td><td class="pr-price m-text-5">£89</td></tr>
-      <tr><th scope="row"><span class="pr-name m-text-5">Battery</span><span class="pr-models m-text-3">Most phones made since 2018</span></th><td><span class="pr-time"><span class="pr-bar m-dash" style="--m:30"></span><span class="m-text-3">30 min</span></span></td><td class="pr-price m-text-5">£49</td></tr>
-      <tr><th scope="row"><span class="pr-name m-text-5">Charging port</span><span class="pr-models m-text-3">USB-C and Lightning</span></th><td><span class="pr-time"><span class="pr-bar m-dash" style="--m:40"></span><span class="m-text-3">40 min</span></span></td><td class="pr-price m-text-5">£45</td></tr>
-      <tr><th scope="row"><span class="pr-name m-text-5">Rear glass</span><span class="pr-models m-text-3">iPhone 12–16</span></th><td><span class="pr-time"><span class="pr-bar m-dash" style="--m:120"></span><span class="m-text-3">2 h</span></span></td><td class="pr-price m-text-5">£69</td></tr>
-      <tr><th scope="row"><span class="pr-name m-text-5">Camera lens</span><span class="pr-models m-text-3">All models</span></th><td><span class="pr-time"><span class="pr-bar m-dash" style="--m:20"></span><span class="m-text-3">20 min</span></span></td><td class="pr-price m-text-5">£35</td></tr>
+      <tr class="pr-group"><th colspan="3" scope="colgroup" class="m-text-3">Celulares</th></tr>
+      <tr><th scope="row"><span class="pr-name m-text-5">Pantalla, cristal y display</span><span class="pr-models m-text-3">iPhone 11–16, Pixel 6–9, Galaxy S21–S24</span></th><td><span class="pr-time"><span class="pr-bar m-dash" style="--m:45"></span><span class="m-text-3">45 min</span></span></td><td class="pr-price m-text-5">S/ 430</td></tr>
+      <tr><th scope="row"><span class="pr-name m-text-5">Batería</span><span class="pr-models m-text-3">La mayoría de celulares fabricados desde 2018</span></th><td><span class="pr-time"><span class="pr-bar m-dash" style="--m:30"></span><span class="m-text-3">30 min</span></span></td><td class="pr-price m-text-5">S/ 240</td></tr>
+      <tr><th scope="row"><span class="pr-name m-text-5">Puerto de carga</span><span class="pr-models m-text-3">USB-C y Lightning</span></th><td><span class="pr-time"><span class="pr-bar m-dash" style="--m:40"></span><span class="m-text-3">40 min</span></span></td><td class="pr-price m-text-5">S/ 220</td></tr>
+      <tr><th scope="row"><span class="pr-name m-text-5">Cristal trasero</span><span class="pr-models m-text-3">iPhone 12–16</span></th><td><span class="pr-time"><span class="pr-bar m-dash" style="--m:120"></span><span class="m-text-3">2 h</span></span></td><td class="pr-price m-text-5">S/ 330</td></tr>
+      <tr><th scope="row"><span class="pr-name m-text-5">Lente de la cámara</span><span class="pr-models m-text-3">Todos los modelos</span></th><td><span class="pr-time"><span class="pr-bar m-dash" style="--m:20"></span><span class="m-text-3">20 min</span></span></td><td class="pr-price m-text-5">S/ 170</td></tr>
     </tbody>
     <tbody data-8b-items=":scope > tr:not(.pr-group)" data-8b-motion="dash">
       <tr class="pr-group"><th colspan="3" scope="colgroup" class="m-text-3">Laptops</th></tr>
-      <tr><th scope="row"><span class="pr-name m-text-5">Screen</span><span class="pr-models m-text-3">MacBook Air and Pro since 2018, ThinkPad, XPS</span></th><td><span class="pr-time"><span class="pr-bar m-dash" style="--m:180"></span><span class="m-text-3">3 h</span></span></td><td class="pr-price m-text-5">£179</td></tr>
-      <tr><th scope="row"><span class="pr-name m-text-5">Battery</span><span class="pr-models m-text-3">Most laptops made since 2016</span></th><td><span class="pr-time"><span class="pr-bar m-dash" style="--m:60"></span><span class="m-text-3">1 h</span></span></td><td class="pr-price m-text-5">£99</td></tr>
-      <tr><th scope="row"><span class="pr-name m-text-5">Keyboard</span><span class="pr-models m-text-3">MacBook, ThinkPad, Surface</span></th><td><span class="pr-time"><span class="pr-bar m-dash" style="--m:150"></span><span class="m-text-3">2 h 30</span></span></td><td class="pr-price m-text-5">£119</td></tr>
-      <tr><th scope="row"><span class="pr-name m-text-5">Fan clean and thermal paste</span><span class="pr-models m-text-3">All laptops</span></th><td><span class="pr-time"><span class="pr-bar m-dash" style="--m:60"></span><span class="m-text-3">1 h</span></span></td><td class="pr-price m-text-5">£59</td></tr>
-      <tr><th scope="row"><span class="pr-name m-text-5">Charging port or power jack</span><span class="pr-models m-text-3">All laptops</span></th><td><span class="pr-time"><span class="pr-bar m-dash" style="--m:120"></span><span class="m-text-3">2 h</span></span></td><td class="pr-price m-text-5">£79</td></tr>
+      <tr><th scope="row"><span class="pr-name m-text-5">Pantalla</span><span class="pr-models m-text-3">MacBook Air y Pro desde 2018, ThinkPad, XPS</span></th><td><span class="pr-time"><span class="pr-bar m-dash" style="--m:180"></span><span class="m-text-3">3 h</span></span></td><td class="pr-price m-text-5">S/ 860</td></tr>
+      <tr><th scope="row"><span class="pr-name m-text-5">Batería</span><span class="pr-models m-text-3">La mayoría de laptops fabricadas desde 2016</span></th><td><span class="pr-time"><span class="pr-bar m-dash" style="--m:60"></span><span class="m-text-3">1 h</span></span></td><td class="pr-price m-text-5">S/ 480</td></tr>
+      <tr><th scope="row"><span class="pr-name m-text-5">Teclado</span><span class="pr-models m-text-3">MacBook, ThinkPad, Surface</span></th><td><span class="pr-time"><span class="pr-bar m-dash" style="--m:150"></span><span class="m-text-3">2 h 30</span></span></td><td class="pr-price m-text-5">S/ 570</td></tr>
+      <tr><th scope="row"><span class="pr-name m-text-5">Limpieza del ventilador y pasta térmica</span><span class="pr-models m-text-3">Todas las laptops</span></th><td><span class="pr-time"><span class="pr-bar m-dash" style="--m:60"></span><span class="m-text-3">1 h</span></span></td><td class="pr-price m-text-5">S/ 280</td></tr>
+      <tr><th scope="row"><span class="pr-name m-text-5">Puerto de carga o conector de corriente</span><span class="pr-models m-text-3">Todas las laptops</span></th><td><span class="pr-time"><span class="pr-bar m-dash" style="--m:120"></span><span class="m-text-3">2 h</span></span></td><td class="pr-price m-text-5">S/ 380</td></tr>
     </tbody>
     <tbody data-8b-items=":scope > tr:not(.pr-group)" data-8b-motion="dash">
-      <tr class="pr-group"><th colspan="3" scope="colgroup" class="m-text-3">Tablets and consoles</th></tr>
-      <tr><th scope="row"><span class="pr-name m-text-5">iPad glass</span><span class="pr-models m-text-3">iPad 7–10, Air, mini</span></th><td><span class="pr-time"><span class="pr-bar m-dash" style="--m:120"></span><span class="m-text-3">2 h</span></span></td><td class="pr-price m-text-5">£79</td></tr>
-      <tr><th scope="row"><span class="pr-name m-text-5">Joystick drift</span><span class="pr-models m-text-3">Switch, Switch OLED, Switch Lite</span></th><td><span class="pr-time"><span class="pr-bar m-dash" style="--m:30"></span><span class="m-text-3">30 min</span></span></td><td class="pr-price m-text-5">£35</td></tr>
-      <tr><th scope="row"><span class="pr-name m-text-5">HDMI port</span><span class="pr-models m-text-3">PlayStation 5, Xbox Series</span></th><td><span class="pr-time"><span class="pr-bar m-dash" style="--m:120"></span><span class="m-text-3">2 h</span></span></td><td class="pr-price m-text-5">£85</td></tr>
+      <tr class="pr-group"><th colspan="3" scope="colgroup" class="m-text-3">Tablets y consolas</th></tr>
+      <tr><th scope="row"><span class="pr-name m-text-5">Cristal del iPad</span><span class="pr-models m-text-3">iPad 7–10, Air, mini</span></th><td><span class="pr-time"><span class="pr-bar m-dash" style="--m:120"></span><span class="m-text-3">2 h</span></span></td><td class="pr-price m-text-5">S/ 380</td></tr>
+      <tr><th scope="row"><span class="pr-name m-text-5">Drift del joystick</span><span class="pr-models m-text-3">Switch, Switch OLED, Switch Lite</span></th><td><span class="pr-time"><span class="pr-bar m-dash" style="--m:30"></span><span class="m-text-3">30 min</span></span></td><td class="pr-price m-text-5">S/ 170</td></tr>
+      <tr><th scope="row"><span class="pr-name m-text-5">Puerto HDMI</span><span class="pr-models m-text-3">PlayStation 5, Xbox Series</span></th><td><span class="pr-time"><span class="pr-bar m-dash" style="--m:120"></span><span class="m-text-3">2 h</span></span></td><td class="pr-price m-text-5">S/ 410</td></tr>
     </tbody>
   </table>
-  <p class="pr-foot m-text-3">Water damage and data recovery are priced after the diagnosis: usually a day at the bench, from £59.</p>
+  <p class="pr-foot m-text-3">El precio de los daños por agua y la recuperación de datos se determina tras el diagnóstico: normalmente un día de trabajo, desde S/ 280.</p>
 </section>
 <!-- bench: how-we-work block: staircase heading over a wide photo cut into four strips, three columns of text (demo: "Fixed at the window.") (animation: scene:bench-strips) -->
 <section id="bench" class="m-surface" data-8b-section="bench">
-  <p class="m-spread" data-8b-motion="spread" data-8b-split="words">Nothing goes to a back room</p>
-  <h2 class="bn-title m-text-2"><span class="bn-w bn-w1">Fixed</span> <span class="bn-w bn-w2">at the</span> <span class="bn-w bn-w3">window.</span></h2>
+  <p class="m-spread" data-8b-motion="spread" data-8b-split="words">Nada se lleva a una trastienda</p>
+  <h2 class="bn-title m-text-2"><span class="bn-w bn-w1">Reparamos</span> <span class="bn-w bn-w2">a la</span> <span class="bn-w bn-w3">vista.</span></h2>
   <figure class="bn-photo">
     <div class="bn-strips">
-      <div class="bn-strip"><img src="https://images.unsplash.com/photo-1735875530804-d661ca2001da?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Mnx8ZWxlY3Ryb25pY3MlMjB3b3JrYmVuY2h8ZW58MXwwfHx8MTc5MTM4MjM0M3ww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1240&amp;q=60" alt="A technician working on a phone under a magnifier at a lit repair bench" width="1600" height="1067" loading="lazy"></div>
+      <div class="bn-strip"><img src="https://images.unsplash.com/photo-1735875530804-d661ca2001da?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Mnx8ZWxlY3Ryb25pY3MlMjB3b3JrYmVuY2h8ZW58MXwwfHx8MTc5MTM4MjM0M3ww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1240&amp;q=60" alt="Un técnico repara un celular bajo una lupa en un banco de trabajo iluminado" width="1600" height="1067" loading="lazy"></div>
       <div class="bn-strip" aria-hidden="true"><img src="https://images.unsplash.com/photo-1735875530804-d661ca2001da?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Mnx8ZWxlY3Ryb25pY3MlMjB3b3JrYmVuY2h8ZW58MXwwfHx8MTc5MTM4MjM0M3ww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1240&amp;q=60" alt="" width="1600" height="1067" loading="lazy"></div>
       <div class="bn-strip" aria-hidden="true"><img src="https://images.unsplash.com/photo-1735875530804-d661ca2001da?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Mnx8ZWxlY3Ryb25pY3MlMjB3b3JrYmVuY2h8ZW58MXwwfHx8MTc5MTM4MjM0M3ww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1240&amp;q=60" alt="" width="1600" height="1067" loading="lazy"></div>
       <div class="bn-strip" aria-hidden="true"><img src="https://images.unsplash.com/photo-1735875530804-d661ca2001da?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Mnx8ZWxlY3Ryb25pY3MlMjB3b3JrYmVuY2h8ZW58MXwwfHx8MTc5MTM4MjM0M3ww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1240&amp;q=60" alt="" width="1600" height="1067" loading="lazy"></div>
     </div>
-    <figcaption class="m-text-3">The window bench on Tib Street: magnifier camera on, picture on the screen at the counter.</figcaption>
+    <figcaption class="m-text-3">El banco de trabajo del local de Miraflores: cámara con lupa y la imagen en una pantalla del mostrador.</figcaption>
   </figure>
   <div class="bn-cols l-grid">
-    <p class="m-text">The bench sits in the shop window under a magnifier camera that mirrors to a screen at the counter. Sit and watch, or get a coffee across the road and follow it on your phone.</p>
-    <p class="m-text">Nothing goes to a back room. If the board has to come out, you see it come out; if a screw strips, you hear about it before we try again.</p>
-    <p class="m-text">When it is done, the same twelve checks run again in front of you, and you sign the ticket only once everything works.</p>
+    <p class="m-text">La mesa de reparación está junto a un ventanal, bajo una cámara con lupa que transmite la imagen a una pantalla del mostrador. Puedes sentarte a mirar o tomar un café enfrente y seguir el trabajo desde tu celular.</p>
+    <p class="m-text">Nada se lleva a una trastienda. Si hay que retirar la placa, lo verás; si se daña un tornillo, te lo diremos antes de volver a intentarlo.</p>
+    <p class="m-text">Al terminar, repetimos delante de ti las mismas doce comprobaciones y firmas la ficha cuando todo funciona.</p>
   </div>
 </section>
 <!-- parts: comparison table of three options with four rows and an example price (demo: Original, Certified, Value parts) -->
 <section id="parts" class="m-surface-2" data-8b-section="parts">
-  <p class="m-spread" data-8b-motion="spread" data-8b-split="words">We always say which part we fitted</p>
+  <p class="m-spread" data-8b-motion="spread" data-8b-split="words">Siempre te decimos qué pieza hemos instalado</p>
   <div class="pt-head l-grid">
-    <h2 class="pt-title m-text-4">Three grades of part. You choose, and the receipt names the one we fitted.</h2>
-    <figure class="pt-photo"><img src="https://images.unsplash.com/photo-1723299256651-814d70520c01?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8M3x8cGhvbmUlMjByZXBhaXJ8ZW58MXwyfHx8MTc5MTM4MjMyNnww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=570&amp;q=60" alt="A phone's internal parts laid out under blue light" width="1600" height="1600" loading="lazy"></figure>
+    <h2 class="pt-title m-text-4">Tres calidades de piezas. Tú eliges y el recibo indica cuál hemos instalado.</h2>
+    <figure class="pt-photo"><img src="https://images.unsplash.com/photo-1723299256651-814d70520c01?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8M3x8cGhvbmUlMjByZXBhaXJ8ZW58MXwyfHx8MTc5MTM4MjMyNnww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=570&amp;q=60" alt="Componentes internos de un celular colocados bajo una luz azul" width="1600" height="1600" loading="lazy"></figure>
   </div>
   <table class="pt-sheet">
-    <caption class="sr-only">The three grades of replacement part compared</caption>
+    <caption class="sr-only">Comparativa de las tres calidades de piezas de repuesto</caption>
     <thead>
-      <tr><td></td><th scope="col" class="m-text-4">Original</th><th scope="col" class="m-text-4">Certified</th><th scope="col" class="m-text-4">Value</th></tr>
+      <tr><td></td><th scope="col" class="m-text-4">Original</th><th scope="col" class="m-text-4">Certificada</th><th scope="col" class="m-text-4">Económica</th></tr>
     </thead>
     <tbody class="m-text-5" data-8b-items=":scope > tr" data-8b-motion="dash">
-      <tr><th scope="row" class="m-text-3"><span class="m-dash" aria-hidden="true"></span>Made by</th><td>The phone's maker</td><td>The same panel factories</td><td>A good copy</td></tr>
-      <tr><th scope="row" class="m-text-3"><span class="m-dash" aria-hidden="true"></span>Colour and brightness</th><td>Identical</td><td>Within a shade</td><td>Slightly cooler</td></tr>
-      <tr><th scope="row" class="m-text-3"><span class="m-dash" aria-hidden="true"></span>Face ID, True Tone, sensors</th><td>All kept</td><td>All kept</td><td>True Tone moved over by us</td></tr>
-      <tr><th scope="row" class="m-text-3"><span class="m-dash" aria-hidden="true"></span>Warranty</th><td>12 months</td><td>12 months</td><td>6 months</td></tr>
-      <tr><th scope="row" class="m-text-3"><span class="m-dash" aria-hidden="true"></span>iPhone 13 screen, fitted</th><td>£189</td><td>£129</td><td>£89</td></tr>
+      <tr><th scope="row" class="m-text-3"><span class="m-dash" aria-hidden="true"></span>Fabricante</th><td>El fabricante del celular</td><td>Las mismas fábricas de paneles</td><td>Una buena alternativa</td></tr>
+      <tr><th scope="row" class="m-text-3"><span class="m-dash" aria-hidden="true"></span>Color y brillo</th><td>Idénticos</td><td>Muy similares</td><td>Un poco más fríos</td></tr>
+      <tr><th scope="row" class="m-text-3"><span class="m-dash" aria-hidden="true"></span>Face ID, True Tone y sensores</th><td>Se conservan</td><td>Se conservan</td><td>Trasladamos True Tone</td></tr>
+      <tr><th scope="row" class="m-text-3"><span class="m-dash" aria-hidden="true"></span>Garantía</th><td>12 meses</td><td>12 meses</td><td>6 meses</td></tr>
+      <tr><th scope="row" class="m-text-3"><span class="m-dash" aria-hidden="true"></span>Pantalla de iPhone 13 instalada</th><td>S/ 910</td><td>S/ 620</td><td>S/ 430</td></tr>
     </tbody>
   </table>
 </section>
 <!-- refurb: horizontal shelf of numbered products with photo, specs, price and a Reserve link (demo: five refurbished devices) (animation: scene:refurb-shelf) -->
 <section id="refurb" class="m-surface" data-8b-section="refurb">
   <div class="rf-pin">
-    <p class="m-spread" data-8b-motion="spread" data-8b-split="words">They came in for parts and left whole</p>
+    <p class="m-spread" data-8b-motion="spread" data-8b-split="words">Llegaron para piezas y se fueron como nuevos</p>
     <div class="rf-track" data-8b-items=":scope > .rf-item">
       <div class="rf-intro">
-        <h2 class="rf-title m-text-2">Second life</h2>
-        <p class="m-text">Devices traded in or left behind, rebuilt at the same bench with a new battery, run through the twelve checks and sold with the same 12-month warranty. Grade A shows no wear; grade B has light marks on the case and a perfect screen.</p>
+        <h2 class="rf-title m-text-2">Segunda vida</h2>
+        <p class="m-text">Dispositivos entregados como parte de pago o abandonados, reacondicionados en el mismo banco con una batería nueva, sometidos a las doce comprobaciones y vendidos con la misma garantía de 12 meses. El grado A no tiene señales de uso; el grado B presenta leves marcas en la carcasa y una pantalla impecable.</p>
       </div>
       <article class="rf-item">
         <p class="rf-num m-text-3">(01)</p>
-        <figure class="rf-photo"><img src="https://images.unsplash.com/photo-1589492477829-5e65395b66cc?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NHx8cmVmdXJiaXNoZWQlMjBzbWFydHBob25lfGVufDF8MXx8fDE3OTEzODIzNDR8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=440&amp;q=60" alt="A space grey iPhone 11 Pro standing on a white surface" width="1600" height="2400" loading="lazy"></figure>
+        <figure class="rf-photo"><img src="https://images.unsplash.com/photo-1589492477829-5e65395b66cc?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NHx8cmVmdXJiaXNoZWQlMjBzbWFydHBob25lfGVufDF8MXx8fDE3OTEzODIzNDR8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=440&amp;q=60" alt="Un iPhone 11 Pro gris espacial sobre una superficie blanca" width="1600" height="2400" loading="lazy"></figure>
         <h3 class="rf-name m-text-4">iPhone 11 Pro</h3>
-        <p class="rf-spec m-text-3">256 GB · Space grey · Grade A · new battery</p>
-        <p class="rf-buy"><span class="rf-price m-text-5">£329</span><a class="m-link m-text-3" href="#visit">Reserve</a></p>
+        <p class="rf-spec m-text-3">256 GB · Gris espacial · Grado A · batería nueva</p>
+        <p class="rf-buy"><span class="rf-price m-text-5">S/ 1,590</span><a class="m-link m-text-3" href="#visit">Reservar</a></p>
       </article>
       <article class="rf-item">
         <p class="rf-num m-text-3">(02)</p>
-        <figure class="rf-photo"><img src="https://images.unsplash.com/photo-1660945742817-217842d82b55?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MTN8fHVzZWQlMjBsYXB0b3B8ZW58MXwxfHx8MTc5MTM4MjM0NXww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=440&amp;q=60" alt="A dark MacBook Air open on a pale grey surface" width="1600" height="2400" loading="lazy"></figure>
+        <figure class="rf-photo"><img src="https://images.unsplash.com/photo-1660945742817-217842d82b55?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MTN8fHVzZWQlMjBsYXB0b3B8ZW58MXwxfHx8MTc5MTM4MjM0NXww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=440&amp;q=60" alt="Un MacBook Air oscuro abierto sobre una superficie gris clara" width="1600" height="2400" loading="lazy"></figure>
         <h3 class="rf-name m-text-4">MacBook Air 13" M2</h3>
-        <p class="rf-spec m-text-3">8 GB · 256 GB · Midnight · Grade A</p>
-        <p class="rf-buy"><span class="rf-price m-text-5">£749</span><a class="m-link m-text-3" href="#visit">Reserve</a></p>
+        <p class="rf-spec m-text-3">8 GB · 256 GB · Medianoche · Grado A</p>
+        <p class="rf-buy"><span class="rf-price m-text-5">S/ 3,590</span><a class="m-link m-text-3" href="#visit">Reservar</a></p>
       </article>
       <article class="rf-item">
         <p class="rf-num m-text-3">(03)</p>
-        <figure class="rf-photo"><img src="https://images.unsplash.com/photo-1650265424401-9d34eecae180?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NXx8dXNlZCUyMGxhcHRvcHxlbnwxfDF8fHwxNzkxMzgyMzQ1fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=440&amp;q=60" alt="A space grey MacBook Pro half open, lit from the side" width="1600" height="2070" loading="lazy"></figure>
+        <figure class="rf-photo"><img src="https://images.unsplash.com/photo-1650265424401-9d34eecae180?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NXx8dXNlZCUyMGxhcHRvcHxlbnwxfDF8fHwxNzkxMzgyMzQ1fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=440&amp;q=60" alt="Un MacBook Pro gris espacial entreabierto e iluminado de lado" width="1600" height="2070" loading="lazy"></figure>
         <h3 class="rf-name m-text-4">MacBook Pro 16" M1 Pro</h3>
-        <p class="rf-spec m-text-3">16 GB · 512 GB · Space grey · Grade B</p>
-        <p class="rf-buy"><span class="rf-price m-text-5">£1,190</span><a class="m-link m-text-3" href="#visit">Reserve</a></p>
+        <p class="rf-spec m-text-3">16 GB · 512 GB · Gris espacial · Grado B</p>
+        <p class="rf-buy"><span class="rf-price m-text-5">S/ 5,690</span><a class="m-link m-text-3" href="#visit">Reservar</a></p>
       </article>
       <article class="rf-item">
         <p class="rf-num m-text-3">(04)</p>
-        <figure class="rf-photo"><img src="https://images.unsplash.com/photo-1779011008933-0ee9d2ab7abc?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MTB8fHBob25lJTIwYmF0dGVyeSUyMHJlcGxhY2VtZW50fGVufDF8Mnx8fDE3OTEzODIzNDd8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=440&amp;q=60" alt="A hand holding a thin white iPhone Air edge-on" width="1600" height="1600" loading="lazy"></figure>
+        <figure class="rf-photo"><img src="https://images.unsplash.com/photo-1779011008933-0ee9d2ab7abc?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MTB8fHBob25lJTIwYmF0dGVyeSUyMHJlcGxhY2VtZW50fGVufDF8Mnx8fDE3OTEzODIzNDd8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=440&amp;q=60" alt="Una mano sostiene de canto un iPhone Air blanco y fino" width="1600" height="1600" loading="lazy"></figure>
         <h3 class="rf-name m-text-4">iPhone Air</h3>
-        <p class="rf-spec m-text-3">256 GB · Cloud white · Grade A</p>
-        <p class="rf-buy"><span class="rf-price m-text-5">£699</span><a class="m-link m-text-3" href="#visit">Reserve</a></p>
+        <p class="rf-spec m-text-3">256 GB · Blanco nube · Grado A</p>
+        <p class="rf-buy"><span class="rf-price m-text-5">S/ 3,390</span><a class="m-link m-text-3" href="#visit">Reservar</a></p>
       </article>
       <article class="rf-item">
         <p class="rf-num m-text-3">(05)</p>
-        <figure class="rf-photo"><img src="https://images.unsplash.com/photo-1651241680016-cc9e407e7dc3?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Mnx8dXNlZCUyMGxhcHRvcHxlbnwxfDF8fHwxNzkxMzgyMzQ1fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=440&amp;q=60" alt="A silver MacBook Pro seen from behind, lid open" width="1600" height="2400" loading="lazy"></figure>
+        <figure class="rf-photo"><img src="https://images.unsplash.com/photo-1651241680016-cc9e407e7dc3?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Mnx8dXNlZCUyMGxhcHRvcHxlbnwxfDF8fHwxNzkxMzgyMzQ1fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=440&amp;q=60" alt="Un MacBook Pro plateado abierto visto desde atrás" width="1600" height="2400" loading="lazy"></figure>
         <h3 class="rf-name m-text-4">MacBook Pro 14" M2 Pro</h3>
-        <p class="rf-spec m-text-3">16 GB · 1 TB · Silver · Grade A</p>
-        <p class="rf-buy"><span class="rf-price m-text-5">£1,050</span><a class="m-link m-text-3" href="#visit">Reserve</a></p>
+        <p class="rf-spec m-text-3">16 GB · 1 TB · Plateado · Grado A</p>
+        <p class="rf-buy"><span class="rf-price m-text-5">S/ 5,090</span><a class="m-link m-text-3" href="#visit">Reservar</a></p>
       </article>
       <div class="rf-end">
-        <p class="m-text-4">New stock lands every Thursday.</p>
-        <p class="m-text">Ask at the counter or call <a data-8b-placeholder="phone" class="m-link" href="tel:+441610000000">0161 000 0000</a> and we will hold a device for two days.</p>
+        <p class="m-text-4">Cada jueves llegan nuevos dispositivos.</p>
+        <p class="m-text">Pregunta en el mostrador o escríbenos por WhatsApp al <a data-8b-placeholder="phone" class="m-link" href="https://wa.me/51987534674">+51 987 534 674</a> y te reservaremos un dispositivo durante dos días.</p>
       </div>
     </div>
   </div>
 </section>
 <!-- fleet: business offer with a weekly schedule drawn as bars on an hour grid (demo: office and school pickups, Monday to Friday) (animation: scene:fleet-cursor) -->
 <section id="fleet" class="m-surface-2" data-8b-section="fleet">
-  <p class="m-spread" data-8b-motion="spread" data-8b-split="words">One van, five routes, one invoice</p>
+  <p class="m-spread" data-8b-motion="spread" data-8b-split="words">Un vehículo de reparto, cinco rutas y una sola factura</p>
   <div class="fl-head l-grid">
-    <h2 class="fl-title m-text-4">For offices and schools: we collect on a weekly route, leave a loan device for every one we take and invoice once a month.</h2>
+    <h2 class="fl-title m-text-4">Para oficinas y centros educativos: recogemos los equipos cada semana, dejamos uno de préstamo por cada equipo que nos llevamos y facturamos una vez al mes.</h2>
     <div class="fl-side">
-      <p class="m-text">Accounts start at five devices. Your staff hand broken kit to reception; it comes back on the next run with the ticket and the twelve checks attached.</p>
-      <a data-8b-placeholder="email" class="m-btn-2" href="mailto:fleet@reflow.example"><span class="m-btn__label">Open an account</span></a>
+      <p class="m-text">Las cuentas empiezan a partir de cinco dispositivos. El personal entrega los equipos averiados en recepción y los devolvemos en la siguiente ruta, con su ficha y las doce comprobaciones.</p>
+      <a data-8b-placeholder="email" class="m-btn-2" href="mailto:empresas@reparacionespapus.example"><span class="m-btn__label">Abrir una cuenta</span></a>
     </div>
   </div>
   <div class="fl-board">
     <div class="fl-axis m-text-3" aria-hidden="true"><span>08</span><span>10</span><span>12</span><span>14</span><span>16</span><span>18</span></div>
     <ol class="fl-days" data-8b-items=":scope > li">
       <li class="fl-day">
-        <p class="fl-label"><span class="m-text-5">Monday</span><span class="m-text-3">Northern Quarter, Ancoats</span></p>
+        <p class="fl-label"><span class="m-text-5">Lunes</span><span class="m-text-3">Miraflores, Barranco</span></p>
         <p class="fl-track"><span class="fl-win" style="--a:8.5;--b:10"><span class="fl-time m-text-3">08:30–10:00</span><span class="fl-bar"></span></span><span class="fl-win" style="--a:15;--b:16.5"><span class="fl-time m-text-3">15:00–16:30</span><span class="fl-bar"></span></span></p>
       </li>
       <li class="fl-day">
-        <p class="fl-label"><span class="m-text-5">Tuesday</span><span class="m-text-3">Salford Quays, MediaCity</span></p>
+        <p class="fl-label"><span class="m-text-5">Martes</span><span class="m-text-3">San Isidro, Magdalena</span></p>
         <p class="fl-track"><span class="fl-win" style="--a:9;--b:11"><span class="fl-time m-text-3">09:00–11:00</span><span class="fl-bar"></span></span><span class="fl-win" style="--a:14;--b:15"><span class="fl-time m-text-3">14:00–15:00</span><span class="fl-bar"></span></span></p>
       </li>
       <li class="fl-day">
-        <p class="fl-label"><span class="m-text-5">Wednesday</span><span class="m-text-3">Spinningfields, Deansgate</span></p>
+        <p class="fl-label"><span class="m-text-5">Miércoles</span><span class="m-text-3">Surco, San Borja</span></p>
         <p class="fl-track"><span class="fl-win" style="--a:8;--b:9.5"><span class="fl-time m-text-3">08:00–09:30</span><span class="fl-bar"></span></span><span class="fl-win" style="--a:13;--b:15"><span class="fl-time m-text-3">13:00–15:00</span><span class="fl-bar"></span></span></p>
       </li>
       <li class="fl-day">
-        <p class="fl-label"><span class="m-text-5">Thursday</span><span class="m-text-3">Oxford Road universities</span></p>
+        <p class="fl-label"><span class="m-text-5">Jueves</span><span class="m-text-3">Jesús María, Lince</span></p>
         <p class="fl-track"><span class="fl-win" style="--a:10;--b:12.5"><span class="fl-time m-text-3">10:00–12:30</span><span class="fl-bar"></span></span><span class="fl-win" style="--a:16;--b:17.5"><span class="fl-time m-text-3">16:00–17:30</span><span class="fl-bar"></span></span></p>
       </li>
       <li class="fl-day">
-        <p class="fl-label"><span class="m-text-5">Friday</span><span class="m-text-3">Didsbury, Stockport</span></p>
+        <p class="fl-label"><span class="m-text-5">Viernes</span><span class="m-text-3">Pueblo Libre, San Miguel</span></p>
         <p class="fl-track"><span class="fl-win" style="--a:9;--b:10.5"><span class="fl-time m-text-3">09:00–10:30</span><span class="fl-bar"></span></span><span class="fl-win" style="--a:14.5;--b:16"><span class="fl-time m-text-3">14:30–16:00</span><span class="fl-bar"></span></span></p>
       </li>
     </ol>
@@ -1059,78 +1065,78 @@ if (matchMedia('(prefers-reduced-motion: no-preference)').matches && CSS.support
 </section>
 <!-- mailin: how it works: four steps under one dashed line and a button (demo: repair by post) -->
 <section id="mailin" class="m-surface" data-8b-section="mailin">
-  <p class="m-spread" data-8b-motion="spread" data-8b-split="words">Not in Manchester? Post it to the bench</p>
+  <p class="m-spread" data-8b-motion="spread" data-8b-split="words">¿Estás en otra ciudad del Perú? Envíalo al taller</p>
   <div class="ml-grid l-grid">
-    <h2 class="ml-title m-text-2">Post it.</h2>
+    <h2 class="ml-title m-text-2">Envíalo.</h2>
     <ol class="ml-steps" data-8b-items=":scope > li" data-8b-motion="dash">
-      <li class="ml-step"><span class="m-dash" aria-hidden="true"></span><h3 class="m-text-5">Book online</h3><p class="m-text">Tell us the model and the fault. We reply with a price range the same day.</p></li>
-      <li class="ml-step"><span class="m-dash" aria-hidden="true"></span><h3 class="m-text-5">Box it</h3><p class="m-text">We send a padded box and a prepaid label. Drop it at any post office.</p></li>
-      <li class="ml-step"><span class="m-dash" aria-hidden="true"></span><h3 class="m-text-5">Watch the diagnosis</h3><p class="m-text">A video call from the bench camera. You approve the final price before work starts.</p></li>
-      <li class="ml-step"><span class="m-dash" aria-hidden="true"></span><h3 class="m-text-5">Back by courier</h3><p class="m-text">Fixed, tested and tracked home, usually within three working days.</p></li>
+      <li class="ml-step"><span class="m-dash" aria-hidden="true"></span><h3 class="m-text-5">Reserva en línea</h3><p class="m-text">Dinos el modelo y la avería. Te responderemos ese mismo día con un rango de precios.</p></li>
+      <li class="ml-step"><span class="m-dash" aria-hidden="true"></span><h3 class="m-text-5">Empaquétalo</h3><p class="m-text">Coordinamos el recojo por courier y te indicamos cómo embalarlo de forma segura.</p></li>
+      <li class="ml-step"><span class="m-dash" aria-hidden="true"></span><h3 class="m-text-5">Sigue el diagnóstico</h3><p class="m-text">Haremos una videollamada desde la cámara del banco de trabajo. Aprobarás el precio final antes de empezar.</p></li>
+      <li class="ml-step"><span class="m-dash" aria-hidden="true"></span><h3 class="m-text-5">Te lo enviamos</h3><p class="m-text">Reparado, probado y enviado a tu domicilio con seguimiento, normalmente en tres días hábiles.</p></li>
     </ol>
     <div class="ml-cta">
-      <a class="m-btn" href="#visit"><span class="m-btn__label">Request a box</span></a>
-      <p class="m-text-3">Return postage is free on repairs over £60.</p>
+      <a class="m-btn" href="#visit"><span class="m-btn__label">Coordinar recojo</span></a>
+      <p class="m-text-3">El envío de vuelta es gratis en reparaciones de más de S/ 300.</p>
     </div>
   </div>
 </section>
 <!-- reviews: three customer quotes in large type, each with name and device (animation: scene:reviews-read) -->
 <section id="reviews" class="m-surface-2" data-8b-section="reviews">
-  <p class="m-spread" data-8b-motion="spread" data-8b-split="words">Said at the counter</p>
+  <p class="m-spread" data-8b-motion="spread" data-8b-split="words">Lo que cuentan en el mostrador</p>
   <ul class="rv-list" data-8b-items=":scope > li">
     <li class="rv-item">
-      <blockquote class="rv-quote m-text-4"><span class="rv-sel" aria-hidden="true"></span><p data-8b-split="words">They showed me the water damage under the magnifier before I paid anything. Fixed in a day, and cheaper than the quote.</p></blockquote>
-      <p class="rv-by m-text-3">Priya · Pixel 7 · water damage</p>
+      <blockquote class="rv-quote m-text-4"><span class="rv-sel" aria-hidden="true"></span><p data-8b-split="words">Me enseñaron los daños por agua con la lupa antes de cobrarme nada. Lo repararon en un día y costó menos que el presupuesto.</p></blockquote>
+      <p class="rv-by m-text-3">Valeria · Pixel 7 · daños por agua</p>
     </li>
     <li class="rv-item">
-      <blockquote class="rv-quote m-text-4"><span class="rv-sel" aria-hidden="true"></span><p data-8b-split="words">I watched them swap my MacBook keyboard from the café across the road. It felt like a cooking show with screwdrivers.</p></blockquote>
-      <p class="rv-by m-text-3">Tom · MacBook Pro 13" · keyboard</p>
+      <blockquote class="rv-quote m-text-4"><span class="rv-sel" aria-hidden="true"></span><p data-8b-split="words">Vi cómo cambiaban el teclado de mi MacBook desde el café de enfrente. Parecía un programa de cocina, pero con destornilladores.</p></blockquote>
+      <p class="rv-by m-text-3">José · MacBook Pro 13" · teclado</p>
     </li>
     <li class="rv-item">
-      <blockquote class="rv-quote m-text-4"><span class="rv-sel" aria-hidden="true"></span><p data-8b-split="words">They told me my old iPad was not worth fixing and sold me a rebuilt one with a year's warranty. That honesty is why I keep coming back.</p></blockquote>
-      <p class="rv-by m-text-3">Aisha · iPad Air · refurbished</p>
+      <blockquote class="rv-quote m-text-4"><span class="rv-sel" aria-hidden="true"></span><p data-8b-split="words">Me dijeron que no merecía la pena reparar mi iPad viejo y me vendieron uno reacondicionado con un año de garantía. Por su sinceridad sigo volviendo.</p></blockquote>
+      <p class="rv-by m-text-3">Lucía · iPad Air · reacondicionado</p>
     </li>
   </ul>
 </section>
 <!-- faq: questions and answers (native <details>) -->
 <section id="faq" class="m-surface" data-8b-section="faq">
-  <p class="m-spread" data-8b-motion="spread" data-8b-split="words">Asked at the counter</p>
+  <p class="m-spread" data-8b-motion="spread" data-8b-split="words">Preguntas frecuentes</p>
   <div class="fq-grid l-grid">
-    <h2 class="fq-title m-text-2"><span>Before</span> <span>you</span> <span>ask.</span></h2>
+    <h2 class="fq-title m-text-2"><span>Antes</span> <span>de</span> <span>preguntar.</span></h2>
     <div class="fq-list" data-8b-items=":scope > details">
-      <details class="fq-item"><summary class="m-text-4">Do I need to give you my passcode?</summary><p class="m-text">For screens, batteries, ports and cameras, no: we test those with the phone locked. For board and data work we ask for it on the ticket and delete it from our notes when the job is closed.</p></details>
-      <details class="fq-item"><summary class="m-text-4">Will I lose my photos and messages?</summary><p class="m-text">A screen, battery or port repair never touches your storage. Back up anyway if you can; for water and board repairs we tell you the risk before we start.</p></details>
-      <details class="fq-item"><summary class="m-text-4">What if you cannot fix it?</summary><p class="m-text">You pay nothing beyond the free diagnosis. If a part has to be ordered just for you, we say so before ordering it.</p></details>
-      <details class="fq-item"><summary class="m-text-4">Do you fix water damage?</summary><p class="m-text">Yes. Bring it in switched off, and skip the bag of rice. We clean the board in an ultrasonic bath and tell you within a day what survived.</p></details>
-      <details class="fq-item"><summary class="m-text-4">What does the warranty cover?</summary><p class="m-text">The part we fitted and our work on it, for twelve months from the ticket date. Drops and new water damage are not covered, but we will still look at it for free.</p></details>
-      <details class="fq-item"><summary class="m-text-4">Do you buy broken devices?</summary><p class="m-text">We do, for parts or to rebuild for the refurbished shelf. Bring it in and we make an offer after the diagnosis.</p></details>
+      <details class="fq-item"><summary class="m-text-4">¿Tengo que darles mi código de desbloqueo?</summary><p class="m-text">Para reparar pantallas, baterías, puertos y cámaras, no: lo comprobamos con el celular bloqueado. Para reparar la placa o recuperar datos, lo anotamos en la ficha y lo borramos de nuestras notas al cerrar el trabajo.</p></details>
+      <details class="fq-item"><summary class="m-text-4">¿Perderé mis fotos y mensajes?</summary><p class="m-text">Las reparaciones de pantalla, batería o puerto no afectan al almacenamiento. Aun así, haz una copia de seguridad si puedes; antes de reparar daños por agua o en la placa, te explicaremos los riesgos.</p></details>
+      <details class="fq-item"><summary class="m-text-4">¿Qué pasa si no podéis repararlo?</summary><p class="m-text">No pagarás nada aparte del diagnóstico gratuito. Si tenemos que pedir una pieza específicamente para ti, te avisaremos antes de encargarla.</p></details>
+      <details class="fq-item"><summary class="m-text-4">¿Reparáis daños por agua?</summary><p class="m-text">Sí. Tráelo apagado y olvídate del truco del arroz. Limpiamos la placa en un baño ultrasónico y en menos de un día te diremos qué se ha podido salvar.</p></details>
+      <details class="fq-item"><summary class="m-text-4">¿Qué cubre la garantía?</summary><p class="m-text">La pieza instalada y nuestro trabajo durante doce meses desde la fecha de la ficha. No cubre golpes ni nuevos daños por agua, pero lo revisaremos gratis.</p></details>
+      <details class="fq-item"><summary class="m-text-4">¿Compran dispositivos averiados?</summary><p class="m-text">Sí, para piezas o para reacondicionarlos y venderlos. Tráelo y te haremos una oferta después del diagnóstico.</p></details>
     </div>
   </div>
 </section>
 <!-- visit: contact and booking: staircase heading, address, hours, phone and email, a photo and a booking form (placeholders) (animation: scene:visit-grow) -->
 <section id="visit" class="m-surface-2" data-8b-section="visit">
-  <h2 class="vs-title m-text-2"><span class="vs-w vs-w1">Come</span> <span class="vs-w vs-w2">to the</span> <span class="vs-w vs-w3">bench.</span></h2>
+  <h2 class="vs-title m-text-2"><span class="vs-w vs-w1">Ven</span> <span class="vs-w vs-w2">al</span> <span class="vs-w vs-w3">taller.</span></h2>
   <div class="vs-grid l-grid">
     <div class="vs-info">
       <dl class="vs-facts">
-        <div><dt class="m-text-3">Address</dt><dd class="m-text">23 Tib Street, Northern Quarter<br>Manchester M4 1LX</dd></div>
-        <div><dt class="m-text-3">Hours</dt><dd class="m-text">Monday to Saturday, 09:00–19:00<br>Walk-ins until 18:00 · Sunday closed</dd></div>
-        <div><dt class="m-text-3">Call or write</dt><dd class="m-text"><a data-8b-placeholder="phone" class="m-link" href="tel:+441610000000">0161 000 0000</a><br><a data-8b-placeholder="email" class="m-link" href="mailto:bench@reflow.example">bench@reflow.example</a></dd></div>
-        <div><dt class="m-text-3">Getting here</dt><dd class="m-text">Four minutes from the Market Street tram stop. Bike rack outside the window.</dd></div>
+        <div><dt class="m-text-3">Dirección simulada</dt><dd class="m-text">Av. Papus 123, Miraflores<br>Lima, Perú</dd></div>
+        <div><dt class="m-text-3">Horario</dt><dd class="m-text">De lunes a sábado, 09:00–19:00<br>Atención sin cita hasta las 18:00 · Domingo cerrado</dd></div>
+        <div><dt class="m-text-3">WhatsApp y correo</dt><dd class="m-text"><a data-8b-placeholder="phone" class="m-link" href="https://wa.me/51987534674">+51 987 534 674</a><br><a data-8b-placeholder="email" class="m-link" href="mailto:contacto@reparacionespapus.example">contacto@reparacionespapus.example</a></dd></div>
+        <div><dt class="m-text-3">Cómo llegar</dt><dd class="m-text">A pocos minutos del paradero Benavides del Metropolitano. Dirección de ejemplo para esta página.</dd></div>
       </dl>
-      <figure class="vs-photo"><img src="https://images.unsplash.com/photo-1777153184385-cff867582a1c?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NHx8ZWxlY3Ryb25pY3MlMjB3b3JrYmVuY2h8ZW58MXwwfHx8MTc5MTM4MjM0M3ww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=660&amp;q=60" alt="A technician at a crowded workbench soldering a small board, in black and white" width="1600" height="1084" loading="lazy"></figure>
+      <figure class="vs-photo"><img src="https://images.unsplash.com/photo-1777153184385-cff867582a1c?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NHx8ZWxlY3Ryb25pY3MlMjB3b3JrYmVuY2h8ZW58MXwwfHx8MTc5MTM4MjM0M3ww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=660&amp;q=60" alt="Un técnico suelda una pequeña placa en un banco de trabajo lleno de herramientas, en blanco y negro" width="1600" height="1084" loading="lazy"></figure>
     </div>
     <form data-8b-placeholder="form" class="vs-form" action="#" novalidate>
-      <p class="vs-form__title m-text-4">Book a slot at the bench</p>
-      <label class="m-field"><span class="m-field__label">Your name</span><input class="m-field__control" name="name" type="text" autocomplete="name" required></label>
-      <label class="m-field"><span class="m-field__label">Phone or email</span><input class="m-field__control" name="contact" type="text" autocomplete="email" required></label>
-      <label class="m-field"><span class="m-field__label">Device</span><select class="m-field__control" name="device"><option>Phone</option><option>Laptop</option><option>Tablet</option><option>Console</option><option>Something else</option></select></label>
-      <label class="m-field"><span class="m-field__label">Model</span><input class="m-field__control" name="model" type="text" placeholder="e.g. iPhone 13, ThinkPad T14"></label>
-      <label class="m-field vs-wide"><span class="m-field__label">What is wrong?</span><textarea class="m-field__control" name="fault" rows="3"></textarea></label>
-      <label class="m-field"><span class="m-field__label">When</span><select class="m-field__control" name="when"><option>Today, walk-in</option><option>Tomorrow</option><option>Later this week</option></select></label>
+      <p class="vs-form__title m-text-4">Reserva una hora en el taller</p>
+      <label class="m-field"><span class="m-field__label">Tu nombre</span><input class="m-field__control" name="name" type="text" autocomplete="name" required></label>
+      <label class="m-field"><span class="m-field__label">Celular o correo electrónico</span><input class="m-field__control" name="contact" type="text" autocomplete="email" required></label>
+      <label class="m-field"><span class="m-field__label">Dispositivo</span><select class="m-field__control" name="device"><option>Celular</option><option>Laptop</option><option>Tablet</option><option>Consola</option><option>Otro</option></select></label>
+      <label class="m-field"><span class="m-field__label">Modelo</span><input class="m-field__control" name="model" type="text" placeholder="p. ej., iPhone 13, ThinkPad T14"></label>
+      <label class="m-field vs-wide"><span class="m-field__label">¿Qué le ocurre?</span><textarea class="m-field__control" name="fault" rows="3"></textarea></label>
+      <label class="m-field"><span class="m-field__label">¿Cuándo?</span><select class="m-field__control" name="when"><option>Hoy, sin cita</option><option>Mañana</option><option>Más adelante esta semana</option></select></label>
       <div class="vs-submit">
-        <button class="m-btn-2" type="submit"><span class="m-btn__label">Book a slot</span></button>
-        <p class="vs-status m-text-3" role="status" data-ok="Thanks. We will confirm your slot by text or email within the hour." data-error="Please add your name and a phone number or email so we can confirm."></p>
+        <button class="m-btn-2" type="submit"><span class="m-btn__label">Reservar hora</span></button>
+        <p class="vs-status m-text-3" role="status" data-ok="Gracias. Confirmaremos tu reserva por mensaje o correo electrónico en menos de una hora." data-error="Indica tu nombre y un teléfono o correo electrónico para que podamos confirmar la reserva."></p>
       </div>
     </form>
   </div>
@@ -1140,32 +1146,33 @@ if (matchMedia('(prefers-reduced-motion: no-preference)').matches && CSS.support
 <footer id="footer" class="m-surface" data-8b-section="footer">
   <div class="ft-rule" aria-hidden="true" data-8b-items=":scope > .m-dash" data-8b-motion="dash"><span class="m-dash"></span><span class="m-dash"></span><span class="m-dash"></span><span class="m-dash"></span><span class="m-dash"></span><span class="m-dash"></span><span class="m-dash"></span><span class="m-dash"></span><span class="m-dash"></span><span class="m-dash"></span><span class="m-dash"></span><span class="m-dash"></span></div>
   <div class="ft-grid l-grid">
-    <p class="ft-brand m-text-4">Reflow. Phones and laptops, opened in the window and handed back working.</p>
+    <p class="ft-brand m-text-4">ReparacionesPapus. Abrimos celulares y laptops a la vista y te los devolvemos funcionando.</p>
     <div class="ft-col m-text-3">
-      <h2 class="m-text-3">Visit</h2>
-      <p>23 Tib Street<br>Manchester M4 1LX</p>
-      <p>Mon–Sat 09:00–19:00</p>
+      <h2 class="m-text-3">Visítanos</h2>
+      <p>Av. Papus 123, Miraflores<br>Lima, Perú · Dirección simulada</p>
+      <p>Lun–sáb 09:00–19:00</p>
     </div>
     <div class="ft-col m-text-3">
-      <h2 class="m-text-3">Contact</h2>
-      <a data-8b-placeholder="phone" class="m-link" href="tel:+441610000000">0161 000 0000</a>
-      <a data-8b-placeholder="email" class="m-link" href="mailto:bench@reflow.example">bench@reflow.example</a>
-      <a class="m-link" href="#visit">Book a repair</a>
+      <h2 class="m-text-3">Contacto</h2>
+      <a data-8b-placeholder="phone" class="m-link" href="https://wa.me/51987534674">+51 987 534 674</a>
+      <a data-8b-placeholder="email" class="m-link" href="mailto:contacto@reparacionespapus.example">contacto@reparacionespapus.example</a>
+      <a class="m-link" href="#visit">Pedir reparación</a>
     </div>
     <div class="ft-col m-text-3">
-      <h2 class="m-text-3">On this page</h2>
-      <a class="m-link" href="#diagnosis">Diagnosis</a>
-      <a class="m-link" href="#prices">Price wall</a>
-      <a class="m-link" href="#refurb">Refurbished</a>
-      <a class="m-link" href="#fleet">Business accounts</a>
-      <a class="m-link" href="#faq">Questions</a>
+      <h2 class="m-text-3">En esta página</h2>
+      <a class="m-link" href="#diagnosis">Diagnóstico</a>
+      <a class="m-link" href="#prices">Precios</a>
+      <a class="m-link" href="#refurb">Reacondicionados</a>
+      <a class="m-link" href="#fleet">Cuentas para empresas</a>
+      <a class="m-link" href="#faq">Preguntas</a>
     </div>
   </div>
   <div class="ft-legal m-text-3">
-    <p>© 2026 Reflow Repair Ltd · Registered in England · Design: <a href="https://8b.com/" style="color:inherit" data-8b-credit>8B</a></p>
-    <a class="m-link" href="#opening">Back to top</a>
+    <p>© 2026 ReparacionesPapus · Diseño: <a href="https://8b.com/" style="color:inherit" data-8b-credit>8B</a></p>
+    <a class="m-link" href="#opening">Volver arriba</a>
   </div>
 </footer>
+<a class="whatsapp-float" href="https://wa.me/51987534674?text=Hola%2C%20quiero%20consultar%20sobre%20una%20reparaci%C3%B3n" target="_blank" rel="noopener noreferrer" aria-label="Escríbenos por WhatsApp al +51 987 534 674">Escríbenos por WhatsApp</a>
 <script data-8b-part="section-script:navigation">
 (() => {
   const root = document.getElementById('navigation');
